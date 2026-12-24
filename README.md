@@ -148,6 +148,10 @@ Additional Code0 activities will be documented here only after they are genuinel
 
 Krikbuzz Live has a working local frontend build and backend health endpoint. Further integration testing, security hardening, automated tests and deployment remain part of the development roadmap.
 
+## Application Screenshot
+
+![Krikbuzz Live Scoreboard](frontend/public/krikbuzz-live-screenshot.png)
+
 ## Repository
 
 [GitHub — Krikbuzz Live](https://github.com/maheshkumarraulo/krikbuzz-live)
