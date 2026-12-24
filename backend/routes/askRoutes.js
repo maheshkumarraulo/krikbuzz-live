@@ -1,5 +1,5 @@
 import express from "express";
-import { askMatch } from "../controllers/askController.js";
+import { askMatch } from "../controllers/askcontroller.js";
 import authMiddleware from "../middleware/authMiddleware.js";
 
 const router = express.Router();
