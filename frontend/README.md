@@ -152,6 +152,14 @@ Code0 was used as an AI-assisted development tool for repository analysis, code 
 - Tested login, invalid email rejection, duplicate signup rejection, and email case normalization using Postman.
 - Verified the expected API responses.
 
+**3. QA Test Planning and Debugging Review
+
+**How Code0 helped:** Used Code0 to perform a read-only QA review of the Krikbuzz Live repository. It identified test scenarios covering authentication, admin authorization, match management, toss, match simulation, live score APIs, player statistics, and error handling.
+
+**Independent verification:** Reviewed the suggested findings against the actual source code and distinguished code-level observations from tests requiring runtime execution.
+
+**Outcome:** Created a structured QA test plan with expected API responses, edge cases, and potential security issues. No files were modified by Code0 during this review.
+
 ### Independent Testing and Verification
 
 - Tested authentication using Postman.
