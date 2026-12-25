@@ -1,10 +1,10 @@
 # 🏏 Krikbuzz Live
 
-A real-time cricket scoring and fan engagement platform built using the MERN stack.
+A full-stack cricket scoring and fan engagement platform built using the MERN stack.
 
 ## 🚀 Project Overview
 
-Krikbuzz Live is a full-stack cricket application that allows users to follow live cricket matches, view ball-by-ball updates, track player statistics, and access match information.
+Krikbuzz Live allows users to follow cricket matches, view ball-by-ball updates, track player statistics, and access match information through a web application.
 
 ## ✨ Features
 
@@ -19,7 +19,7 @@ Krikbuzz Live is a full-stack cricket application that allows users to follow li
 - Bowling statistics and economy rates
 - Player information
 - REST API integration
-- WebSocket infrastructure for live updates
+- WebSocket server infrastructure for live match updates and replay support
 
 ## 🛠️ Tech Stack
 
@@ -132,15 +132,25 @@ Open `http://localhost:5173` in your browser.
 
 ## 🤖 AI-Assisted Development & Code0 Experience
 
-Code0 was used as a development assistance tool during repository review and debugging.
+Code0 was used as an AI-assisted development tool for repository analysis, code review, and debugging.
 
-### Verified Code0 Activity
+### Verified Code0 Activities
 
-1. **Repository Code Review**
-   - Used Code0 to review the existing project structure and identify potential implementation issues.
-   - Independently inspected the backend WebSocket implementation.
-   - Identified and fixed a missing `broadcastBall` export in `websocketHub.js`.
-   - Verified that the backend started successfully after the fix.
+**1. Repository Code Review**
+
+- Used Code0 to review the existing project structure and identify potential implementation issues.
+- Independently inspected the backend WebSocket implementation.
+- Identified and fixed a missing `broadcastBall` export in `websocketHub.js`.
+- Verified that the backend started successfully after the fix.
+
+**2. Authentication & Authorization Security Review**
+
+- Used Code0 to review JWT authentication middleware, admin authorization, signup and login validation, and potential security issues.
+- Independently inspected the authentication and authorization implementation.
+- Improved JWT payload validation in `authMiddleware.js`.
+- Improved signup and login input validation and email normalization in `authController.js`.
+- Tested login, invalid email rejection, duplicate signup rejection, and email case normalization using Postman.
+- Verified the expected API responses.
 
 ### Independent Testing and Verification
 
@@ -151,13 +161,13 @@ Code0 was used as a development assistance tool during repository review and deb
 - Tested the frontend and deployed production application.
 - Built the frontend successfully using Vite.
 
-*Additional Code0 activities will be documented here after they are genuinely completed and independently verified.*
-
 ## 🧪 Testing
 
 The following functionality has been manually tested:
 
 - Authentication and admin access
+- Signup and login validation
+- Duplicate email validation
 - Match toss API
 - Match start API
 - Automatic match simulation
@@ -182,4 +192,4 @@ This project provided practical experience in:
 
 ## 📌 Project Status
 
-The application is deployed and its core match simulation, scoreboard, and player statistics functionality has been tested locally and in production.
+The application is deployed, and its core match simulation, scoreboard, authentication, and player statistics functionality has been tested locally and in production.
